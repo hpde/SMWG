@@ -1,13 +1,25 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Spase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.spase-group.org/data/schema" xsi:schemaLocation="http://www.spase-group.org/data/schema http://www.spase-group.org/data/schema/spase-2_0_0.xsd">
-  <Version>2.0.0</Version>
+<?xml version='1.0' encoding='UTF-8'?>
+<Spase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.spase-group.org/data/schema" xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.8.0.xsd">
+  <Version>2.8.0</Version>
   <Instrument>
     <ResourceID>spase://SMWG/Instrument/ACE/EPAM</ResourceID>
+    <NamingAuthority>SMWG</NamingAuthority>
+    <ResourceType>Instrument</ResourceType>
     <ResourceHeader>
       <ResourceName>ACE Electron Proton Alpha Monitor</ResourceName>
       <AlternateName>ACE EPAM</AlternateName>
       <AlternateName>1997-045A-08</AlternateName>
-      <ReleaseDate>2019-05-05T12:34:56Z</ReleaseDate>
+      <ReleaseDate>2026-12-11T11:39:07Z</ReleaseDate>
+      <RevisionHistory>
+        <RevisionEvent>
+          <ReleaseDate>2019-05-05T12:34:56Z</ReleaseDate>
+          <Note>Only known prior ReleaseDate of the metadata</Note>
+        </RevisionEvent>
+        <RevisionEvent>
+          <ReleaseDate>2026-12-11T11:39:07Z</ReleaseDate>
+          <Note>Fixed PersonID. Changed http to https in top-level schemaLocation attribute. Fixed version number separator in top-level schemaLocation attribute. Updated to 2.8.0. Added ResourceType and NamingAuthority. ZCB</Note>
+        </RevisionEvent>
+      </RevisionHistory>
       <Description>EPAM is composed of five telescope apertures of three different types.
       Two Low Energy Foil Spectrometers (LEFS) measure the flux and direction of electrons above 30 keV (geometry factor = 0.397 cm^2 sr),
       two Low Energy Magnetic Spectrometers (LEMS) measure the flux and direction of ions greater than 50 keV (geometry factor = 0.48 cm^2 sr),
@@ -15,34 +27,32 @@
       The telescopes use the spin of the spacecraft to sweep the full sky. Solid-state detectors are used to measure the energy and composition of the incoming particles.
 </Description>
       <Contact>
-        <!-- Dennis Haggerty -->
-        <PersonID>spase://SMWG/Person/Dennis.Haggerty</PersonID>
+        <PersonID>spase://SMWG/Person/Dennis.K.Haggerty</PersonID>
         <Role>TechnicalContact</Role>
-</Contact>
+      </Contact>
       <Contact>
-        <!-- Robert Gold -->
         <PersonID>spase://SMWG/Person/Robert.E.Gold</PersonID>
         <Role>CoInvestigator</Role>
-</Contact>
+      </Contact>
       <InformationURL>
         <Name>Instrument description</Name>
         <URL>http://sd-www.jhuapl.edu/ACE/EPAM/</URL>
         <Description>Description of the ACE EPAM instrument design and instrument characteristics, with links to data and other documentation</Description>
-</InformationURL>
+      </InformationURL>
       <InformationURL>
         <Name>NSSDC's Master Catalog</Name>
         <URL>https://nssdc.gsfc.nasa.gov/nmc/experiment/display.action?id=1997-045A-08</URL>
         <Description>Information about the EPAM experiment on the ACE mission.</Description>
-</InformationURL>
-   <InformationURL>
+      </InformationURL>
+      <InformationURL>
         <Name>Space Science Reviews Journal Article</Name>
         <URL>https://link.springer.com/article/10.1023/A:1005088115759</URL>
         <Description>Detailed information about the Electron Proton Alpha Monitor experiment on the ACE mission.</Description>
-</InformationURL>
+      </InformationURL>
       <PriorID>spase://SMWG/instrument/1997-045A-08</PriorID>
-</ResourceHeader>
+    </ResourceHeader>
     <InstrumentType>EnergeticParticleInstrument</InstrumentType>
     <InvestigationName>Electron Proton and Alpha Monitor (EPAM) on ACE</InvestigationName>
     <ObservatoryID>spase://SMWG/Observatory/ACE</ObservatoryID>
-</Instrument>
+  </Instrument>
 </Spase>
