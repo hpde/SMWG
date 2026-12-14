@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.7.2.xsd">
+  <Version>2.7.2</Version>
+  <Instrument>
+    <ResourceID>spase://SMWG/Instrument/IMAP/MAG</ResourceID>
+    <ResourceHeader>
+      <ResourceName>IMAP Magnetometer (MAG)</ResourceName>
+      <AlternateName>IMAP MAG</AlternateName>
+      <ReleaseDate>2026-12-09T03:59:58Z</ReleaseDate>
+      <RevisionHistory>
+        <RevisionEvent>
+          <ReleaseDate>2026-12-09T03:59:58Z</ReleaseDate>
+          <Note>Initial SPASE 2.7.2 XML resource description submission, OK</Note>
+        </RevisionEvent>
+      </RevisionHistory>
+      <Description>The Magnetometer (MAG) on NASA's Interstellar Mapping and Acceleration Probe (IMAP) measures the strength, direction, and fluctuations of the local interplanetary magnetic field near the Sun-Earth L1 point. MAG uses two three-axis fluxgate sensors, an inboard sensor (MAGi) and an outboard sensor (MAGo), mounted on a 2.5 m boom to reduce magnetic interference from the spacecraft. The measurements support studies of charged-particle acceleration and transport in the heliosphere and the dynamics of interplanetary shocks. MAG also supplies magnetic-field measurements for IMAP's I-ALiRT space-weather service. The instrument was developed at Imperial College London.</Description>
+      <Acknowledgement>Please acknowledge the IMAP MAG instrument team and Timothy S. Horbury in publications using these data.</Acknowledgement>
+      <Contact>
+        <PersonID>spase://SMWG/Person/Timothy.S.Horbury</PersonID>
+        <Role>InstrumentLead</Role>
+        <Note>IMAP MAG Science Lead, Imperial College London.</Note>
+      </Contact>
+      <Contact>
+        <PersonID>spase://SMWG/Person/Helen.O'Brien</PersonID>
+        <Role>ProjectManager</Role>
+        <Note>IMAP MAG Instrument Manager, Imperial College London.</Note>
+      </Contact>
+      <InformationURL>
+        <Name>IMAP Magnetometer (MAG)</Name>
+        <URL>https://imap.princeton.edu/mission/instruments/magnetometer-mag</URL>
+        <Description>Official mission description of the MAG instrument, its measurements, science objectives, and team.</Description>
+      </InformationURL>
+      <InformationURL>
+        <Name>IMAP MAG at Imperial College London</Name>
+        <URL>https://www.imperial.ac.uk/space-and-atmospheric-physics/research/missions-and-projects/space-missions/imap/</URL>
+        <Description>Instrument-team information, sensor configuration, and the official Science Lead and Instrument Manager roles.</Description>
+      </InformationURL>
+      <InformationURL>
+        <Name>The IMAP Magnetometer</Name>
+        <URL>https://doi.org/10.1007/s11214-026-01277-8</URL>
+        <Description>Horbury et al. (2026), Space Science Reviews, 222, article 44. Instrument design, performance, calibration, and data products.</Description>
+      </InformationURL>
+    </ResourceHeader>
+    <InstrumentType>Magnetometer</InstrumentType>
+    <InvestigationName>IMAP Magnetometer (MAG) investigation</InvestigationName>
+    <ObservatoryID>spase://SMWG/Observatory/IMAP</ObservatoryID>
+  </Instrument>
+</Spase>
