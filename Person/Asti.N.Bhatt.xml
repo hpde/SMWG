@@ -1,8 +1,10 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<Spase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.spase-group.org/data/schema" xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.7.1.xsd">
-  <Version>2.7.1</Version>
+<Spase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.spase-group.org/data/schema" xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.8.0.xsd">
+  <Version>2.8.0</Version>
   <Person>
     <ResourceID>spase://SMWG/Person/Asti.N.Bhatt</ResourceID>
+    <NamingAuthority>SMWG</NamingAuthority>
+    <ResourceType>Person</ResourceType>
     <PersonName>Asti N. Bhatt</PersonName>
     <OrganizationName>SRI International: Menlo Park, CA, US</OrganizationName>
     <Email>asti.bhatt@sri.com</Email>
