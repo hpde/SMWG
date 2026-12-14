@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.spase-group.org/data/schema  https://www.spase-group.org/data/schema/spase-2.8.0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/IMAP/SWE</ResourceID>
+      <ResourceHeader>
+         <ResourceName>IMAP Solar Wind Electron (SWE) instrument</ResourceName>
+          <AlternateName>IMAP SWE</AlternateName>
+         <ReleaseDate>2026-12-14T18:31:33Z</ReleaseDate>
+         <RevisionHistory>
+            <RevisionEvent>
+               <ReleaseDate>2026-12-14T18:31:33Z</ReleaseDate>
+               <Note>Initial SPASE 2.8.0 XML resource description submission, OK</Note>
+            </RevisionEvent>
+         </RevisionHistory>
+         <Description>The Solar Wind Electron (SWE) instrument on NASA&#039;s Interstellar Mapping and Acceleration Probe (IMAP) measures the three-dimensional distributions of thermal and suprathermal solar wind electrons near the Sun-Earth L1 point. SWE uses a 120-degree spherical-section electrostatic analyzer and seven channel electron multiplier detectors to measure electrons over an energy range of 1-5000 eV. </Description>
+         <Acknowledgement>Please acknowledge the IMAP SWE instrument team and Ruth Skoug in publications using these data.</Acknowledgement>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Ruth.Skoug</PersonID>
+            <Role>InstrumentLead</Role>
+         </Contact>
+         <InformationURL>
+            <Name>IMAP Solar Wind Electron (SWE) Instrument</Name>
+            <URL>https://imap.princeton.edu/mission/instruments/solar-wind-electron-swe</URL>
+            <Description>Official IMAP mission overview of the SWE instrument, including its electron measurements, operating principles, science objectives, and instrument team.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>IMAP SWE Technical Overview</Name>
+            <URL>https://imap.princeton.edu/mission/instruments/solar-wind-electron-swe/swe-technical-overview</URL>
+            <Description>Technical overview of electrostatic analyzer, seven channel electron multiplier detectors, viewing geometry, and contributions to solar wind science.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>IMAP SWE Instrument Paper</Name>
+            <URL>https://doi.org/10.1007/s11214-026-01299-2</URL>
+            <Description>Skoug et al. (2026), Space Science Reviews, volume 222, article 45. Instrument design, performance, operations, and data processing.</Description>
+         </InformationURL>
+      </ResourceHeader>
+      <InstrumentType>ElectrostaticAnalyser</InstrumentType>
+      <InvestigationName>The Solar Wind Electron (SWE) instrument</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IMAP</ObservatoryID>
+   </Instrument>
+</Spase>
