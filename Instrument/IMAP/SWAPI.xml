@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.8.0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/IMAP/SWAPI</ResourceID>
+      <ResourceHeader>
+         <ResourceName>IMAP Solar Wind and Pickup Ion (SWAPI) instrument</ResourceName>
+         <AlternateName>IMAP SWAPI</AlternateName>
+         <AlternateName>Solar Wind and Pickup Ions (SWAPI)</AlternateName>
+         <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+         <RevisionHistory>
+            <RevisionEvent>
+               <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+               <Note>Initial SPASE 2.8.0 instrument metadata description prepared from the cited mission and instrument sources, OK</Note>
+            </RevisionEvent>
+         </RevisionHistory>
+         <Description>The Solar Wind and Pickup Ion (SWAPI) instrument on IMAP measures energy-per-charge distributions of solar wind protons, alpha particles, and the combined interstellar hydrogen and helium pickup-ion population near the Sun-Earth L1 point. Its spherical top-hat electrostatic analyzer covers approximately 0.1-20 keV/q. A partially attenuating entrance assembly accommodates the intense solar wind while preserving sensitivity to the much weaker pickup-ion population. An ultrathin carbon foil and two channel electron multipliers provide coincidence detection that suppresses background. The observations support determination of solar wind density, speed, and temperature, and studies of pickup-ion evolution and particle acceleration. Developed at Princeton University with heritage from New Horizons/SWAP, SWAPI also supplies solar wind measurements to IMAP's I-ALiRT space-weather service.</Description>
+         <Acknowledgement>Please acknowledge the IMAP SWAPI instrument team and Jamie S. Rankin in publications using these data.</Acknowledgement>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Jamie.S.Rankin</PersonID>
+            <Role>InstrumentLead</Role>
+            <Note>SWAPI Instrument Lead.</Note>
+         </Contact>
+         <InformationURL>
+            <Name>IMAP SWAPI instrument</Name>
+            <URL>https://imap.princeton.edu/mission/instruments/solar-wind-and-pickup-ions-swapi</URL>
+            <Description>Official mission description of SWAPI, its science objectives, measurement approach, and team.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>SWAPI Technical Overview</Name>
+            <URL>https://imap.princeton.edu/mission/instruments/solar-wind-and-pickup-ions-swapi/swapi-technical-overview</URL>
+            <Description>Official overview of solar wind and pickup-ion measurements and instrument design.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>Solar Wind and Pickup Ion (SWAPI) Instrument on NASA’s Interstellar Mapping and Acceleration Probe (IMAP)</Name>
+            <URL>https://doi.org/10.1007/s11214-025-01229-8</URL>
+            <Description>Rankin et al. (2025), Space Science Reviews, 221, article 108. Instrument design, performance, calibration, and science measurements.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>IMAP Instrument Leadership</Name>
+            <URL>https://imap.princeton.edu/team/imap-leadership</URL>
+            <Description>Official mission directory used to identify the instrument lead.</Description>
+         </InformationURL>
+      </ResourceHeader>
+      <InstrumentType>ElectrostaticAnalyser</InstrumentType>
+      <InvestigationName>IMAP Solar Wind and Pickup Ion (SWAPI) investigation</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IMAP</ObservatoryID>
+   </Instrument>
+</Spase>
