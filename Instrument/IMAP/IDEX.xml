@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.8.0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/IMAP/IDEX</ResourceID>
+      <ResourceHeader>
+         <ResourceName>IMAP Interstellar Dust Experiment (IDEX)</ResourceName>
+         <AlternateName>Interstellar Dust Experiment (IDEX)</AlternateName>
+         <ReleaseDate>2026-12-14T23:56:58Z</ReleaseDate>
+         <RevisionHistory>
+            <RevisionEvent>
+               <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+               <Note>Initial SPASE 2.8.0 instrument metadata description, OK.</Note>
+            </RevisionEvent>
+         </RevisionHistory>
+         <Description>The Interstellar Dust Experiment (IDEX) on IMAP measures the flux, mass distribution, and composition of interstellar and interplanetary dust near the Sun-Earth L1 point. It uses impact ionization and time-of-flight mass spectrometry: high-speed grains strike a gold-coated target, creating ions that are guided by electrostatic fields, including a reflectron, to a multiplier detector. The resulting mass spectra and impact signals characterize particle composition and physical properties, including estimates of grain mass and speed. Measurements can resolve elemental or molecular constituents and selected isotopes of individual dust particles. IDEX supports comparisons of solid interstellar matter with neutral gas and pickup ions observed by other IMAP instruments. It was built at the University of Colorado Boulder's Laboratory for Atmospheric and Space Physics.</Description>
+         <Acknowledgement>Please acknowledge the IDEX instrument team and Mihaly Horanyi in publications using these data.</Acknowledgement>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Mihaly.Horanyi</PersonID>
+            <Role>InstrumentLead</Role>
+            <Note>IDEX Instrument Lead.</Note>
+         </Contact>
+         <InformationURL>
+            <Name>IDEX instrument overview</Name>
+            <URL>https://imap.princeton.edu/mission/instruments/interstellar-dust-experiment-idex</URL>
+            <Description>Official mission description of the IDEX instrument, measurement systems, science objectives, and team.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>Interstellar Dust Experiment (IDEX) Onboard NASA's Interstellar Mapping And Acceleration Probe (IMAP)</Name>
+            <URL>https://doi.org/10.1007/s11214-025-01230-1</URL>
+            <Description>Horanyi et al. (2025), Space Science Reviews, 221, article 102. Instrument principles, energy coverage, calibration, and data products.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>IMAP Instrument Leadership</Name>
+            <URL>https://imap.princeton.edu/team/imap-leadership</URL>
+            <Description>Official mission directory used to identify the instrument lead.</Description>
+         </InformationURL>
+      </ResourceHeader>
+      <InstrumentType>DustDetector</InstrumentType>
+      <InstrumentType>MassSpectrometer</InstrumentType>
+      <InvestigationName>IDEX</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IMAP</ObservatoryID>
+   </Instrument>
+</Spase>
