@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.8.0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/IMAP/GLOWS</ResourceID>
+      <ResourceHeader>
+         <ResourceName>IMAP Global Solar Wind Structure (GLOWS)</ResourceName>
+         <AlternateName>Global Solar Wind Structure (GLOWS)</AlternateName>
+         <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+         <RevisionHistory>
+            <RevisionEvent>
+               <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+               <Note>Initial SPASE 2.8.0 instrument metadata description, OK</Note>
+            </RevisionEvent>
+         </RevisionHistory>
+         <Description>The Global Solar Wind Structure (GLOWS) instrument on IMAP remotely measures the heliospheric Lyman-alpha glow produced when solar ultraviolet radiation is resonantly scattered by interstellar neutral hydrogen. It is a non-imaging, single-pixel photometer operating near 121.6 nm. A baffle, collimator, and spectral filter select the incoming light, and a channel electron multiplier counts photons. Spacecraft rotation scans its field of view around the spin axis, producing light curves. Their interpretation constrains how solar-wind speed and density vary with heliographic latitude and time through charge-exchange ionization of neutral hydrogen. The results also support corrections for neutral-atom losses in other IMAP observations. GLOWS was developed by the Space Research Centre of the Polish Academy of Sciences.</Description>
+         <Acknowledgement>Please acknowledge the IMAP GLOWS instrument team and M. Bzowski in publications using these data.</Acknowledgement>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Maciej.Bzowski</PersonID>
+            <Role>InstrumentLead</Role>
+            <Note>GLOWS Instrument Lead.</Note>
+         </Contact>
+         <InformationURL>
+            <Name>GLOWS instrument overview</Name>
+            <URL>https://imap.princeton.edu/mission/instruments/global-solar-wind-structure-glows</URL>
+            <Description>Official IMAP mission overview of the GLOWS instrument.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>GLObal Solar Wind Structure (GLOWS)</Name>
+            <URL>https://doi.org/10.1007/s11214-025-01233-y</URL>
+            <Description>Bzowski et al. (2025), Space Science Reviews, volume 221, article 105. Instrument design, performance, operations, and data processing.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>IMAP Instrument Leadership</Name>
+            <URL>https://imap.princeton.edu/team/imap-leadership</URL>
+            <Description>Official mission directory used to identify the instrument lead.</Description>
+         </InformationURL>
+      </ResourceHeader>
+      <InstrumentType>Photometer</InstrumentType>
+      <InvestigationName>GLOWS</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IMAP</ObservatoryID>
+   </Instrument>
+</Spase>
