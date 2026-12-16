@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.8.0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/IMAP/Ultra</ResourceID>
+      <ResourceHeader>
+         <ResourceName>IMAP-Ultra Energetic Neutral Atom Imager</ResourceName>
+         <AlternateName>IMAP-Ultra</AlternateName>
+         <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+         <RevisionHistory>
+            <RevisionEvent>
+               <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+               <Note>Initial SPASE 2.8.0 instrument metadata description, OK.</Note>
+            </RevisionEvent>
+         </RevisionHistory>
+         <Description>IMAP-Ultra comprises two slit-based energetic neutral atom imagers on NASA's Interstellar Mapping and Acceleration Probe (IMAP), observing the heliosheath and beyond. The sensors are optimized for hydrogen atoms at 5-40 keV and have demonstrated sensitivity over approximately 3-300 keV. Ultra-45 views 45 degrees from the antisunward spin-axis direction, while Ultra-90 views perpendicular to the spin axis. Charged-particle deflectors suppress incoming ions and electrons. Foil-based time-of-flight measurements and position-sensitive microchannel-plate detectors determine particle speeds and arrival directions. Solid-state detectors measure deposited energy for a subset of higher-energy particles. The combined observations produce maps that reveal the spatial structure and temporal evolution of the outer heliosphere.</Description>
+         <Acknowledgement>Please acknowledge the IMAP Ultra instrument team and G.B.Clark in publications using these data.</Acknowledgement>
+         <Contact>
+            <PersonID>spase://SMWG/Person/George.B.Clark</PersonID>
+            <Role>InstrumentLead</Role>
+            <Note>IMAP-Ultra Instrument Lead.</Note>
+         </Contact>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Matina.Gkioulidou</PersonID>
+            <Role>ProjectScientist</Role>
+            <Note>IMAP-Ultra Instrument Project Scientist.</Note>
+         </Contact>
+         <InformationURL>
+            <Name>IMAP-Ultra instrument overview</Name>
+            <URL>https://imap.princeton.edu/mission/instruments/imap-ultra</URL>
+            <Description>Official IMAP mission overview of the Ultra instrument.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>The IMAP-Ultra Energetic Neutral Atom (ENA) Imager</Name>
+            <URL>https://doi.org/10.1007/s11214-025-01256-5</URL>
+            <Description>Gkioulidou et al. (2026), Space Science Reviews, volume 222, article 4. Instrument design, performance, operations, and data processing.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>IMAP Instrument Leadership</Name>
+            <URL>https://imap.princeton.edu/team/imap-leadership</URL>
+            <Description>Official mission directory used to identify the instrument lead.</Description>
+         </InformationURL>
+      </ResourceHeader>
+      <InstrumentType>NeutralAtomImager</InstrumentType>
+      <InvestigationName>IMAP-Ultra</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IMAP</ObservatoryID>
+   </Instrument>
+</Spase>
