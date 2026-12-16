@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.8.0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/IMAP/HIT</ResourceID>
+      <ResourceHeader>
+         <ResourceName>IMAP High-energy Ion Telescope (HIT)</ResourceName>
+         <AlternateName>High-energy Ion Telescope (HIT)</AlternateName>
+         <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+         <RevisionHistory>
+            <RevisionEvent>
+               <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+               <Note>Initial SPASE 2.8.0 instrument metadata description, OK</Note>
+            </RevisionEvent>
+         </RevisionHistory>
+         <Description>The High-energy Ion Telescope (HIT) on IMAP measures the composition, energy spectra, arrival directions, and time variations of energetic ions from hydrogen through nickel near the Sun-Earth L1 point. Its species-dependent energy coverage extends from a few to tens of MeV per nucleon. Stacks of silicon solid-state detectors use energy-loss and total-energy measurements to identify ions and determine their energies. Multiple apertures and spacecraft rotation provide broad angular coverage. HIT observes solar energetic particles as well as anomalous and galactic cosmic rays, supporting studies of particle acceleration at shocks and transport through the heliosphere. Two apertures also measure energetic electrons for IMAP's I-ALiRT space-weather service. The instrument was developed at NASA Goddard Space Flight Center.</Description>
+         <Acknowledgement>Please acknowledge the IMAP HIT instrument team and Eric R. Christian in publications using these data.</Acknowledgement>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Eric.R.Christian</PersonID>
+            <Role>InstrumentLead</Role>
+            <Note>HIT Instrument Lead.</Note>
+         </Contact>
+         <InformationURL>
+            <Name>HIT instrument overview</Name>
+            <URL>https://imap.princeton.edu/mission/instruments/high-energy-ion-telescope-hit</URL>
+            <Description>Official IMAP mission overview of the HIT instrument.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>The High-Energy Ion Telescope (HIT) for the Interstellar Mapping And Acceleration Probe (IMAP) Mission</Name>
+            <URL>https://doi.org/10.1007/s11214-026-01279-6</URL>
+            <Description>Christian et al. (2026), Space Science Reviews, volume 222, article 23. Instrument design, performance, operations, and data processing.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>IMAP Instrument Leadership</Name>
+            <URL>https://imap.princeton.edu/team/imap-leadership</URL>
+            <Description>Official mission directory used to identify the instrument lead.</Description>
+         </InformationURL>
+      </ResourceHeader>
+      <InstrumentType>EnergeticParticleInstrument</InstrumentType>
+      <InvestigationName>HIT</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IMAP</ObservatoryID>
+   </Instrument>
+</Spase>
