@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.8.0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/IMAP/Hi</ResourceID>
+      <ResourceHeader>
+         <ResourceName>IMAP-Hi High Energy Neutral Atom Imager</ResourceName>
+         <AlternateName>IMAP-Hi</AlternateName>
+         <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+         <RevisionHistory>
+            <RevisionEvent>
+               <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+               <Note>Initial SPASE 2.8.0 instrument metadata description, OK.</Note>
+            </RevisionEvent>
+         </RevisionHistory>
+         <Description>IMAP-Hi consists of two single-pixel energetic neutral atom imagers on NASA's Interstellar Mapping and Acceleration Probe (IMAP). Each sensor measures neutral atoms from the heliosphere's interaction with the local interstellar medium over 0.44-15.6 keV in nine energy passbands. Incoming atoms pass through a collimator and an ultrathin carbon foil that converts a fraction to positive ions. An electrostatic analyzer selects ion energies, and a time-of-flight detector identifies particles and rejects backgrounds. Hi-45 views 45 degrees from the antisunward spin-axis direction, while Hi-90 looks perpendicular to the spin axis. Spacecraft rotation and changing solar pointing provide maps of the structure and variability of the outer heliosphere.</Description>
+         <Acknowledgement>Please acknowledge the IMAP-Hi instrument team and D.B.Reisenfeld in publications using these data.</Acknowledgement>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Daniel.B.Reisenfeld</PersonID>
+            <Role>InstrumentLead</Role>
+            <Note>IMAP-Hi Instrument Lead.</Note>
+         </Contact>
+         <InformationURL>
+            <Name>IMAP-Hi instrument overview</Name>
+            <URL>https://imap.princeton.edu/mission/instruments/imap-hi</URL>
+            <Description>Official mission description of the IMAP-Hi instrument, measurement systems, science objectives, and team.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>The Interstellar Mapping And Acceleration Probe High Energy (IMAP-Hi) Neutral Atom Imager</Name>
+            <URL>https://doi.org/10.1007/s11214-026-01298-3</URL>
+            <Description>Funsten et al. (2026), Space Science Reviews, 222, article 47. Instrument principles, energy coverage, calibration, and data products.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>IMAP Instrument Leadership</Name>
+            <URL>https://imap.princeton.edu/team/imap-leadership</URL>
+            <Description>Official mission directory used to identify the instrument lead.</Description>
+         </InformationURL>
+      </ResourceHeader>
+      <InstrumentType>NeutralAtomImager</InstrumentType>
+      <InvestigationName>IMAP-Hi</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IMAP</ObservatoryID>
+   </Instrument>
+</Spase>
