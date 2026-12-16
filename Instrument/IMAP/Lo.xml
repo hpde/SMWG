@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.8.0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/IMAP/Lo</ResourceID>
+      <ResourceHeader>
+         <ResourceName>IMAP-Lo Neutral Atom Imager</ResourceName>
+         <AlternateName>IMAP-Lo</AlternateName>
+         <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+         <RevisionHistory>
+            <RevisionEvent>
+               <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+               <Note>Initial SPASE 2.8.0 instrument metadata description, OK.</Note>
+            </RevisionEvent>
+         </RevisionHistory>
+         <Description>IMAP-Lo is a single-pixel neutral-atom imager on NASA's Interstellar Mapping and Acceleration Probe (IMAP). It measures low-energy energetic neutral atoms from the heliospheric boundary and interstellar neutral atoms entering the heliosphere, covering approximately 0.01-1 keV. Incoming neutrals interact with a diamond-like carbon conversion surface; the resulting negative ions are selected by an electrostatic analyzer and analyzed by a time-of-flight mass spectrometer. The sensor is mounted on a pivot platform that changes its viewing direction relative to the spacecraft spin axis. These measurements determine the composition and flow of the local interstellar medium and map low-energy neutral-atom emission from the outer heliosphere.</Description>
+         <Acknowledgement>Please acknowledge the IMAP-Lo instrument team and Nathan Schwadron in publications using these data.</Acknowledgement>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Nathan.Schwadron</PersonID>
+            <Role>InstrumentLead</Role>
+            <Note>IMAP-Lo Instrument Lead.</Note>
+         </Contact>
+         <InformationURL>
+            <Name>IMAP-Lo instrument overview</Name>
+            <URL>https://imap.princeton.edu/mission/instruments/imap-lo</URL>
+            <Description>Official mission description of the IMAP-Lo instrument, measurement systems, science objectives, and team.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>The IMAP-Lo Instrument</Name>
+            <URL>https://doi.org/10.1007/s11214-025-01234-x</URL>
+            <Description>Schwadron et al. (2025), Space Science Reviews, 221, article 121. Instrument principles, energy coverage, calibration, and data products.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>IMAP Instrument Leadership</Name>
+            <URL>https://imap.princeton.edu/team/imap-leadership</URL>
+            <Description>Official mission directory used to identify the instrument lead.</Description>
+         </InformationURL>
+      </ResourceHeader>
+      <InstrumentType>NeutralAtomImager</InstrumentType>
+      <InvestigationName>IMAP-Lo</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IMAP</ObservatoryID>
+   </Instrument>
+</Spase>
