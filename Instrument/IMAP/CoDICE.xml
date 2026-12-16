@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.spase-group.org/data/schema https://www.spase-group.org/data/schema/spase-2.8.0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/IMAP/CoDICE</ResourceID>
+      <ResourceHeader>
+         <ResourceName>IMAP Compact Dual Ion Composition Experiment (CoDICE)</ResourceName>
+         <AlternateName>IMAP CoDICE</AlternateName>
+         <AlternateName>Compact Dual Ion Composition Experiment</AlternateName>
+         <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+         <RevisionHistory>
+            <RevisionEvent>
+               <ReleaseDate>2026-12-14T18:42:18Z</ReleaseDate>
+               <Note>Initial SPASE 2.8.0 instrument metadata description, OK.</Note>
+            </RevisionEvent>
+         </RevisionHistory>
+         <Description>The Compact Dual Ion Composition Experiment (CoDICE) on IMAP measures local solar wind, interstellar pickup ions, and suprathermal and energetic ions to investigate particle acceleration and the composition of the local interstellar medium. CoDICE-Lo combines electrostatic energy-per-charge selection with time-of-flight and residual-energy measurements to characterize three-dimensional ion distributions and elemental, isotopic, and charge-state composition over approximately 0.5-80 keV/q. CoDICE-Hi accepts higher-energy ions through separate collimators, bypasses the electrostatic analyzer, and measures their arrival directions and composition over approximately 0.03-5 MeV per nucleon. Both channels share a time-of-flight system; avalanche photodiodes and solid-state detectors measure residual energy. The instrument was developed at Southwest Research Institute and also provides selected measurements for IMAP's I-ALiRT space-weather service.</Description>
+         <Acknowledgement>Please acknowledge the IMAP CoDICE instrument team and S.A.Livi in publications using these data.</Acknowledgement>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Stefano.A.Livi</PersonID>
+            <Role>InstrumentLead</Role>
+            <Note>CoDICE Instrument Lead.</Note>
+         </Contact>
+         <InformationURL>
+            <Name>IMAP CoDICE instrument</Name>
+            <URL>https://imap.princeton.edu/mission/instruments/compact-dual-ion-composition-experiment-codice</URL>
+            <Description>Official mission description of the CoDICE instrument, measurement systems, science objectives, and team.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>CoDICE Technical Overview</Name>
+            <URL>https://imap.princeton.edu/mission/instruments/compact-dual-ion-composition-experiment-codice/codice-technical-overview</URL>
+            <Description>Official overview of the electrostatic analyzer and shared time-of-flight versus energy measurement system.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>The Compact Dual Ion Composition Experiment (CoDICE) for the IMAP Mission</Name>
+            <URL>https://doi.org/10.1007/s11214-025-01251-w</URL>
+            <Description>Livi et al. (2026), Space Science Reviews, 222, article 1. Instrument principles, energy coverage, calibration, and data products.</Description>
+         </InformationURL>
+         <InformationURL>
+            <Name>IMAP Instrument Leadership</Name>
+            <URL>https://imap.princeton.edu/team/imap-leadership</URL>
+            <Description>Official mission directory used to identify the instrument lead.</Description>
+         </InformationURL>
+      </ResourceHeader>
+      <InstrumentType>MassSpectrometer</InstrumentType>
+      <InstrumentType>ElectrostaticAnalyser</InstrumentType>
+      <InstrumentType>EnergeticParticleInstrument</InstrumentType>
+      <InstrumentType>TimeOfFlight</InstrumentType>
+      <InvestigationName>IMAP Compact Dual Ion Composition Experiment (CoDICE) investigation</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IMAP</ObservatoryID>
+   </Instrument>
+</Spase>
