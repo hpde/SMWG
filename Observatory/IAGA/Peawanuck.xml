@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.spase-group.org/data/schema  http://www.spase-group.org/data/schema/spase-2_8_0.xsd">
+   <Version>2.8.0</Version>
+   <Observatory>
+      <ResourceID>spase://SMWG/Observatory/IAGA/Peawanuck</ResourceID>
+      <ResourceHeader>
+         <ResourceName>Cosmic-ray observatory station (Peawanuck Neutron Monitor)</ResourceName>
+         <ReleaseDate>2026-12-17T18:21:57</ReleaseDate>
+         <Description>The Peawanuck Neutron Monitor (cosmic-ray observatory station) is located near the airport in Peawanuck, Ontario, Canada, at roughly 54.98° N, 85.44° W (about 53 m above sea level). Operated as part of the Bartol Research Institute / Spaceship Earth network (code PWNK), with more specs on the NMDB Peawanuck station page and Bartol Peawanuck Neutron Monitor page.</Description>
+         <Contact>
+            <PersonID>spase://SMWG/Person/John.Clem</PersonID>
+            <Role>PrincipalInvestigator</Role>
+         </Contact>
+      </ResourceHeader>
+      <Location>
+         <ObservatoryRegion>Earth</ObservatoryRegion>
+         <Latitude>54.98</Latitude>
+         <Longitude>85.44</Longitude>
+         <Elevation>53</Elevation>
+      </Location>
+   </Observatory>
+</Spase>

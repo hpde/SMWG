@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.spase-group.org/data/schema  http://www.spase-group.org/data/schema/spase-2_8_0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/Ground/Mcmurdo/NeutronMonitor</ResourceID>
+      <ResourceHeader>
+         <ResourceName>McMurdo Neutron Monitor (MCMU)</ResourceName>
+         <ReleaseDate>2026-12-15T18:36:00</ReleaseDate>
+         <Description>The McMurdo Neutron Monitor (MCMU) is a decommissioned ground-based cosmic ray detector that operated at McMurdo Station on Ross Island, Antarctica, from May 1960 until January 2017.</Description>
+         <Contact>
+            <PersonID>spase://SMWG/Person/John.Clem</PersonID>
+            <Role>PrincipalInvestigator</Role>
+         </Contact>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Olga.Y.Uritskaya</PersonID>
+            <Role>MetadataContact</Role>
+         </Contact>
+      </ResourceHeader>
+      <InstrumentType>EnergeticParticleInstrument</InstrumentType>
+      <InvestigationName>IAGA</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IAGA/Mcmurdo</ObservatoryID>
+   </Instrument>
+</Spase>

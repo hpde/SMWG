@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.spase-group.org/data/schema  http://www.spase-group.org/data/schema/spase-2_8_0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/Ground/Goose.Bay/NeutronMonitor </ResourceID>
+      <ResourceHeader>
+         <ResourceName>Goose Bay Neutron Monitor</ResourceName>
+         <ReleaseDate>2026-12-15T12:48:32</ReleaseDate>
+         <Description>The Goose Bay Neutron Monitor is a ground-based cosmic-ray detector in Goose Bay, Canada (originally associated with Atomic Energy of Canada Limited in Chalk River), with archived records starting in November 1964.</Description>
+         <Contact>
+            <PersonID>spase://SMWG/Person/UNKNOWN</PersonID>
+            <Role>PrincipalInvestigator</Role>
+         </Contact>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Olga.Y.Uritskaya</PersonID>
+            <Role>MetadataContact</Role>
+         </Contact>
+      </ResourceHeader>
+      <InstrumentType>EnergeticParticleInstrument</InstrumentType>
+      <InvestigationName>AECL/ National Research Council of Canada (NRC)</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/Ground/Goose.Bay</ObservatoryID>
+   </Instrument>
+</Spase>

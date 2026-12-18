@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.spase-group.org/data/schema  http://www.spase-group.org/data/schema/spase-2_8_0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/Ground/Nain/NeutronMonitor</ResourceID>
+      <ResourceHeader>
+         <ResourceName>Nain Neutron Monitor</ResourceName>
+         <ReleaseDate>2026-12-16T18:36:00</ReleaseDate>
+         <Description>The Nain Neutron Monitor is a ground-based cosmic ray detector operated by the Bartol Research Institute at the University of Delaware, located in Nain, Labrador, Canada.</Description>
+         <Contact>
+            <PersonID>spase://SMWG/Person/John.Clem</PersonID>
+            <Role>PrincipalInvestigator</Role>
+         </Contact>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Olga.Y.Uritskaya</PersonID>
+            <Role>MetadataContact</Role>
+         </Contact>
+      </ResourceHeader>
+      <InstrumentType>EnergeticParticleInstrument</InstrumentType>
+      <InvestigationName>MACCS Network</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/Ground/Nain</ObservatoryID>
+   </Instrument>
+</Spase>

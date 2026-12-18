@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.spase-group.org/data/schema  http://www.spase-group.org/data/schema/spase-2_8_0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/Ground/Fort.Smith/NeutronMonitor</ResourceID>
+      <ResourceHeader>
+         <ResourceName>Fort Smith Neutron Monitor (station code FSMT)</ResourceName>
+         <ReleaseDate>2026-12-16T18:36:00</ReleaseDate>
+         <Description>The Fort Smith Neutron Monitor (station code FSMT) is a high-latitude cosmic-ray station in Fort Smith, Northwest Territories, Canada, operated by the University of Delaware&#039;s Department of Physics and Astronomy and the Bartol Research Institute. It has run continuously since October 4, 2000, feeding into solar radiation storm / Ground Level Enhancement (GLE) monitoring and cosmic-ray archives.</Description>
+         <Contact>
+            <PersonID>spase://SMWG/Person/John.Clem</PersonID>
+            <Role>PrincipalInvestigator</Role>
+         </Contact>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Olga.Y.Uritskaya</PersonID>
+            <Role>MetadataContact</Role>
+         </Contact>
+      </ResourceHeader>
+      <InstrumentType>EnergeticParticleInstrument</InstrumentType>
+      <InvestigationName>IAGA</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IAGA/Fort.Smith</ObservatoryID>
+   </Instrument>
+</Spase>

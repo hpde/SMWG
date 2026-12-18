@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.spase-group.org/data/schema  http://www.spase-group.org/data/schema/spase-2_8_0.xsd">
+   <Version>2.8.0</Version>
+   <Observatory>
+      <ResourceID>spase://SMWG/Observatory/IAGA/Newark</ResourceID>
+      <ResourceHeader>
+         <ResourceName>Sharp Lab of the Bartol Research Institute, Newark, DE</ResourceName>
+         <ReleaseDate>2026-12-17T18:21:57</ReleaseDate>
+         <Description>The detector (The Newark Neutron Monitor ) is housed on the roof of Sharp Lab on the university&#039;s main campus in Newark, Delaware .It is operated by the Bartol Research Institute within the Department of Physics and Astronomy at the University of Delaware and serves as the home station for the Simpson Neutron Monitor Network (formerly the Bartol Neutron Monitor Network)</Description>
+         <Contact>
+            <PersonID>spase://SMWG/Person/John.Clem</PersonID>
+            <Role>PrincipalInvestigator</Role>
+         </Contact>
+      </ResourceHeader>
+      <Location>
+         <ObservatoryRegion>Earth</ObservatoryRegion>
+         <Latitude>39.68</Latitude>
+         <Longitude>75.75</Longitude>
+         <Elevation>50</Elevation>
+      </Location>
+   </Observatory>
+</Spase>

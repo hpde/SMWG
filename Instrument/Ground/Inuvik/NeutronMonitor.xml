@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.spase-group.org/data/schema  http://www.spase-group.org/data/schema/spase-2_8_0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/Ground/Inuvik/NeutronMonitor</ResourceID>
+      <ResourceHeader>
+         <ResourceName>The Inuvik Neutron Monitor (INVK)</ResourceName>
+         <ReleaseDate>2026-12-15T17:48:32</ReleaseDate>
+         <Description>The Inuvik Neutron Monitor (INVK) is a ground-based cosmic ray detector located in Inuvik, Northwest Territories, Canada, near the edge of the Mackenzie River delta. Operated by the University of Delaware&#039;s Bartol Research Institute in collaboration with the local Aurora Research Institute (Inuvik Research Centre), it forms part of the global &quot;Spaceship Earth&quot; network used to monitor space weather and galactic cosmic rays.</Description>
+         <Contact>
+            <PersonID>spase://SMWG/Person/John.Clem</PersonID>
+            <Role>PrincipalInvestigator</Role>
+         </Contact>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Olga.Y.Uritskaya</PersonID>
+            <Role>MetadataContact</Role>
+         </Contact>
+      </ResourceHeader>
+      <InstrumentType>EnergeticParticleInstrument</InstrumentType>
+      <InvestigationName>IAGA</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IAGA/Inuvik</ObservatoryID>
+   </Instrument>
+</Spase>

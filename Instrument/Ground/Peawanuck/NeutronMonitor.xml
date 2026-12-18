@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.spase-group.org/data/schema  http://www.spase-group.org/data/schema/spase-2_8_0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/Ground/Peawanuck/NeutronMonitor</ResourceID>
+      <ResourceHeader>
+         <ResourceName>Peawanuck Neutron Monitor (station code: PWNK</ResourceName>
+         <ReleaseDate>2026-12-15T12:48:32</ReleaseDate>
+         <Description>The Peawanuck Neutron Monitor (station code: PWNK) is a ground-based cosmic ray detector operated by the University of Delaware&#039;s Department of Physics and Astronomy and the Bartol Research Institute. Located near the airport in the Cree community of Peawanuck, Ontario, Canada, it forms part of the global &quot;Spaceship Earth&quot; network used to monitor galactic cosmic rays and solar energetic particles.</Description>
+         <Contact>
+            <PersonID>spase://SMWG/Person/John.Clem</PersonID>
+            <Role>PrincipalInvestigator</Role>
+         </Contact>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Olga.Y.Uritskaya</PersonID>
+            <Role>MetadataContact</Role>
+         </Contact>
+      </ResourceHeader>
+      <InstrumentType>EnergeticParticleInstrument</InstrumentType>
+      <InvestigationName>IAGA</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IAGA/Peawanuck</ObservatoryID>
+   </Instrument>
+</Spase>

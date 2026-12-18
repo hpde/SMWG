@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Spase xmlns="http://www.spase-group.org/data/schema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.spase-group.org/data/schema  http://www.spase-group.org/data/schema/spase-2_8_0.xsd">
+   <Version>2.8.0</Version>
+   <Instrument>
+      <ResourceID>spase://SMWG/Instrument/Ground/South.Pole/BareNeutronMonitor</ResourceID>
+      <ResourceHeader>
+         <ResourceName>South Pole Bare Neutron Monitor </ResourceName>
+         <ReleaseDate>2026-12-09T17:33:52</ReleaseDate>
+         <Description>The South Pole Bare Neutron Monitor is a lead-free cosmic-ray detector array at Amundsen–Scott South Pole Station that pairs with the standard 3NM64 neutron monitor to measure lower-energy atmospheric neutrons</Description>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Surujhdeo.Seunarin</PersonID>
+            <Role>PrincipalInvestigator</Role>
+         </Contact>
+         <Contact>
+            <PersonID>spase://SMWG/Person/Olga.Y.Uritskaya</PersonID>
+            <Role>MetadataContact</Role>
+         </Contact>
+      </ResourceHeader>
+      <InstrumentType>EnergeticParticleInstrument</InstrumentType>
+      <InvestigationName>IAGA</InvestigationName>
+      <ObservatoryID>spase://SMWG/Observatory/IAGA/South.Pole</ObservatoryID>
+   </Instrument>
+</Spase>
